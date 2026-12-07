@@ -27,3 +27,7 @@
 - **Produto:** Discovery, Lean Inception, OKRs, métricas de fluxo, portfólio
 - **Construção:** TypeScript, React, Node.js, Postgres/Supabase, Vercel
 - **Dados e IA:** GCP, BigQuery, Looker, RAG, desenvolvimento assistido por IA
+
+## Vamos conversar
+
+[LinkedIn](https://www.linkedin.com/in/colaresrodolfo/)
